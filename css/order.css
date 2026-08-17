@@ -1,0 +1,71 @@
+#Order{
+    background-image: url("./../images/order/bg_wood.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;/*to cut animation*/
+}
+#Order .container .row .box{
+    background-color: #333333;
+    background-image: url("./../images/order/formBg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 70%;
+    margin: auto;
+    border-radius: 10px;
+    transition-duration: 1s;
+}
+
+#Order .container .row .box:hover{
+    transform: scale(1.03);
+    box-shadow: 3px 1px 3px #000;
+}
+#Order .container .row .box h2{
+    color: #f1b601;
+}
+#Order .container .row .box form{
+    width: 80%;
+    margin: auto;
+}
+#Order .container .row .box form input::placeholder,
+#Order .container .row .box form textarea::placeholder{
+    color:#000;
+}
+#Order .container .row .box form textarea{
+    resize: none;
+    height: 250px;
+}
+#Order .container .row .box form a{
+    width: 100%;
+    border-radius: 10px;
+}
+.input-group-text{
+    align-items: flex-start;
+    background-color: #fff;
+    border: none;
+    padding-top: 7px;
+}
+.form-control{
+    border: none;
+}
+.form-control:focus{
+    border-color: none;
+    box-shadow: none;
+}
+#Order .container .row .item img{
+    animation-name: animate4;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+/* _______________footer________________ */
+
+footer{
+    background-color: #333;
+    padding-block: 7px;
+}
+footer p{
+    margin: auto;
+}

@@ -1,0 +1,134 @@
+#Menu {
+    background: linear-gradient(to right, #2c5364, #203a43, #0f2027);
+}
+ 
+#Menu .nav{
+    border: 1px solid hsl(0, 0%, 100%);
+    border-radius: 10px;
+    overflow: hidden;
+    flex-direction: column
+}
+#Menu  .bigCard{
+    width: fit-content;
+}
+#Menu  .container-fluid .parentMenu .bigCard .smallCard{
+    width: 90%;
+    margin: auto;
+}
+#Menu .nav-link{
+    padding: 0rem;
+}
+#Menu .nav .item {
+    background: radial-gradient(#2c5364, #203a43, #0f2027);
+    border: 1px solid #fff;
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+    width: 80px;
+}
+#Menu .nav-link .item::before{
+    content: "";
+    display: block;
+    width: 15px;
+    height:15px;
+    background-color: #fff;
+    transform:translate(410%,250%) rotate(45deg);
+    transition-duration: .5s;
+}
+#Menu .nav-link.active .item::before{
+    transform: translate(335%,250%) rotate(45deg);
+}
+#Menu .bigCard .smallCard .row.spceilalCard{
+    row-gap: 40px;
+}
+#Menu .bigCard .smallCard .item{
+    border: 2px solid rgb(241, 182, 1);
+    border-radius: 10px;
+    transition-duration: 1s;
+    max-width: 280px;
+    margin: auto;
+}
+#Menu .bigCard .smallCard .item .img img,
+#Menu .bigCard .smallCard .item .img h3{
+    transform: scale(0);
+    transition-duration: 1s;
+}
+#Menu .bigCard .smallCard.show .item .img img,
+#Menu .bigCard .smallCard.show .item .img h3{
+    transform: scale(.8);
+}
+#Menu .bigCard .smallCard .item:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 5px #f1b60166, 0 10px #f1b6014d, 0 15px #f1b60133, 0 20px #f1b6011a, 0 25px #f1b6010d, -5px 5px 40px #f1b60166;
+}
+#Menu .nav .item img {
+    margin: auto;
+    width:100%;
+    border-radius: 13px;
+    transition-duration: .5s;
+}
+#Menu .nav-link.active img {
+    transform: scale(1.3);
+}
+#Menu .nav .item h4 {
+    font-size: 16px;
+    padding-top: 10px;
+}
+#Menu .bigCard .smallCard .item  .content .row .col-4,
+#Menu .bigCard .smallCard .item  .content .row .col-8{
+    transform: translateX(-20px);
+    opacity: 0;
+    transition-duration: 1s;
+}
+#Menu .bigCard .smallCard .item  .content .row .col-4{
+    transition-delay: .5s;
+}
+#Menu .bigCard .smallCard.show .item  .content .row .col-8{
+    transition-delay: 1s;
+}
+#Menu .bigCard .smallCard.show .item  .content .row .col-4,
+#Menu .bigCard .smallCard.show .item  .content .row .col-8{
+    transform: translateX(0px);
+    opacity: 1;
+}
+#Menu .bigCard .smallCard .item  .content .row .col-8 p{
+    color: #ccc;
+}
+#Menu .bigCard .smallCard .item  .content .row .col-8 p sup{
+    color: #f1b601;
+}
+#Menu .bigCard .smallCard .item  .content .row .col-8{
+    position: relative;
+    overflow: hidden;
+}
+#Menu .bigCard .smallCard .item  .content .row .col-8 i{
+    color: #f1b601;
+    font-size: 12px;
+    position: absolute;
+    transition-duration: .5s;
+}
+#Menu .bigCard .smallCard .item  .content .row .col-8 i:not(:first-child){
+    left: -130%;
+}
+#Menu .bigCard .smallCard.show .item  .content .row .col-8 i:nth-of-type(1){
+    z-index: 5;
+    transition-delay: 1.5s;
+}
+#Menu .bigCard .smallCard.show .item  .content .row .col-8 i:nth-of-type(2){
+    transition-delay: 1.6s;
+    left: 35px;
+}
+
+#Menu .bigCard .smallCard.show .item  .content .row .col-8 i:nth-of-type(3){
+    transition-delay: 1.9s;
+    left: 55px;
+}
+
+#Menu .bigCard .smallCard.show .item  .content .row .col-8 i:nth-of-type(4){
+     transition-delay: 2.1s;
+     left: 75px;
+}
+#Menu .bigCard .smallCard.show .item  .content .row .col-8 i:nth-of-type(5){
+    transition-delay: 2.5s;
+    left: 95px;
+}
